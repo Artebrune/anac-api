@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+README.md
+DEPLOYMENT_GUIDE.md
+MIGRATION_POSTGRESQL.md
+
+# IDE
+.idea
+.vscode
+*.iml
+*.ipr
+*.iws
+
+# Build
+target/
+!target/*.jar
+.mvn/wrapper/maven-wrapper.jar
+
+# History
+.history
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Render
+render.yaml
+
+# Uploads
+src/main/resources/static/uploads/
+
+# Test
+src/test/
+
+# Other
+*.log
+.DS_Store
+
